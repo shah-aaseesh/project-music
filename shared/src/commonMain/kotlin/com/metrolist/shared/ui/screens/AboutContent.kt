@@ -251,6 +251,9 @@ val aboutCommunityLinks: List<AboutCommunityLink> =
 val aboutLicenseLink: AboutCommunityLink =
     AboutCommunityLink(AboutCommunityLinkKind.LICENSE, "https://github.com/MetrolistGroup/Metrolist/blob/main/LICENSE")
 
+val aboutSourceLink: AboutCommunityLink =
+    AboutCommunityLink(AboutCommunityLinkKind.REPOSITORY, "https://github.com/MetrolistGroup/Metrolist")
+
 data class AboutScreenText(
     val title: String,
     val creatorSection: String,
